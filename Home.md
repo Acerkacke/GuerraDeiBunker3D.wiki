@@ -1,2 +1,1 @@
-Welcome to the GuerraDeiBunker3D wiki!
-[GitHub](https://github.com/)
+<h1>Bunker Wars Wiki page</h1>
