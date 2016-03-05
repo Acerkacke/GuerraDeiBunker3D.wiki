@@ -1,4 +1,4 @@
-#Bunker Wars Wiki page
+#Shelter Wars Wiki page
 Menu
 * The Idea
 * The Progress
@@ -7,4 +7,4 @@ Menu
 ***
 ##The Idea
 
-The idea is
+The idea is to make a offline/online game where you have to build your own bunker
