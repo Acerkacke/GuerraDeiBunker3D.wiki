@@ -1,8 +1,10 @@
-<h1>Bunker Wars Wiki page</h1>
+#Bunker Wars Wiki page
 Menu
-* Ciao
-* Mamma
+* The Idea
+* The Progress
+* The Producer
 
 ***
+##The Idea
 
-#ciao
+The idea is
